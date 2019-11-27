@@ -40,3 +40,67 @@ succeeded and that it happened with saved credentials.
 credentials), Manipulated credentials
 1. System presents error message
 2. Step 2 in UC1.
+***
+
+# UC4. Register a new user
+### Main scenario
+1. Starts when a user wants to create login-credentials
+2. System ask for username and password
+3. User provides username and password
+4. System saves the credentials and presents a success message
+### Alternative Scenarios
+● 4a. Credentials could not be registered (Username already used, wrong
+username format, Wrong password format.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System presents an error message
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Step 2 in main scenario.
+
+***
+# UC5 Select new month
+### Preconditions
+A user is authenticated. Ex. UC1, UC3
+### Main scenario
+1. Starts when a user wants has logged in.
+2. System asks for month
+3. User selects desired month
+4. System prints all days in the selected month
+### Alternative Scenarios
+● 3a. User wants to keep current month
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System selects current month as default
+***
+
+# UC6 Add note to day
+### Preconditions
+A user is authenticated. Ex. UC1, UC3 and has correct month UC5
+### Main scenario
+1. User presses desired day
+2. System shows a form with title, message, delete button and a save button
+3. User adds desired text to title and message, then save
+4. System saves the form to a database
+5. User returns to the view where all days are shown
+### Alternative Scenarios
+● 4a. System cannot save (inappropriate charters in the form)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System shows error message
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Step 2 in Main scenario
+
+***
+
+# UC7 Change a note
+### Preconditions
+A user is authenticated. Ex. UC1, UC3 and has added a note UC6
+### Main scenario
+1. User presses a day where a note has been added
+2. System shows a form with title, message and an update button
+3. User changes the form
+4. User presses update
+5. System updates the note
+### Alternative Scenarios
+● 5a. System cannot update (bad input for title or message)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System shows error message
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Step 2 in Main scenario
