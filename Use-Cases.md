@@ -61,7 +61,7 @@ username format, Wrong password format.
 ### Preconditions
 A user is authenticated. Ex. UC1, UC3
 ### Main scenario
-1. Starts when a user wants has logged in.
+1. Starts when a user has logged in.
 2. System asks for month
 3. User selects desired month
 4. System prints all days in the selected month
@@ -76,7 +76,7 @@ A user is authenticated. Ex. UC1, UC3
 A user is authenticated. Ex. UC1, UC3 and has correct month UC5
 ### Main scenario
 1. User presses desired day
-2. System shows a form with title, message, delete button and a save button
+2. System shows a form with title, message and a save button
 3. User adds desired text to title and message, then save
 4. System saves the form to a database
 5. User returns to the view where all days are shown
