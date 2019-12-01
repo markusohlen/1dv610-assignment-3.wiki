@@ -45,8 +45,7 @@ Make sure the month generated is the same as now
 
 # Test case 6.3, Saving note with too short note
 ### Input:
-* Test case 1.7
-* Press on different days until you find one that is empty
+* Test case 6.1
 * Write "Title" in Title
 * Write "" (nothing) in Note
 * Press Save
