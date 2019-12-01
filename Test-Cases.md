@@ -11,32 +11,27 @@ Make sure the month generated is the same as now
 # Test case 5.2, Select new month
 ### Input:
 * Test case 1.7
-* Select a new month that isn't now
+* Select "June"
 * Press Change month
 ### Output:
-* The days in the selected month is generated
+* The days in June is generated
 ![](https://i.gyazo.com/35dea667d78cdcd0c8532f1df37f58f2.png)
 
 ***
-# Test case 6.1, Show create new note form
+# Test case 6.1, Show create new event form
 ### Input:
 * Test case 1.7
 * Press on different days until you find one that is empty
-* Write "" (nothing) in Title
-* Write "This is my note" in Note
-* Press Save
 ### Output:
-* Message: "Title is too short, should be at least 1 characters long"
-* Shows the form with Note filled in, like "This is my note"
+* Shows an empty form
 
-![](https://i.gyazo.com/605a7786a7ec33c5280a4d81b9ba620a.png)
+![](https://i.gyazo.com/009925912f6e086ae959a927cd7fe2f2.png)
 
 ***
 
-# Test case 6.2, Saving note with too short title
+# Test case 6.2, Saving event with too short title
 ### Input:
-* Test case 1.7
-* Press on different days until you find one that is empty
+* Test case 6.1
 * Write "" (nothing) in Title
 * Write "This is my note" in Note
 * Press Save
@@ -44,7 +39,7 @@ Make sure the month generated is the same as now
 * Message: "Title is too short, should be at least 1 characters long"
 * Shows the form with Note filled in, like "This is my note"
 
-![](https://i.gyazo.com/605a7786a7ec33c5280a4d81b9ba620a.png)
+![](https://i.gyazo.com/f7dd93ab6e535be95da3f9582514e6fb.png)
 
 ***
 
@@ -59,12 +54,12 @@ Make sure the month generated is the same as now
 * Message: "Note is too short, should be at least 1 characters long"
 * Shows the form with Title filled in, like "Title"
 
-![](https://i.gyazo.com/605a7786a7ec33c5280a4d81b9ba620a.png)
+![](https://i.gyazo.com/1d73bf251a2c735dcbd4b625d550a43c.png)
 
 ***
 
-# Test case 6.4, Saving a note is successful
-Make sure to remember what day you are adding a note to
+# Test case 6.4, Saving an event is successful
+Make sure to remember what day you are adding an event to
 ### Input:
 * Test case 6.1
 * Write "Title" in Title
@@ -78,7 +73,7 @@ Make sure to remember what day you are adding a note to
 
 ***
 
-# Test case 7.1, editing a note should create an update button
+# Test case 7.1, editing an event should create an update button
 ### Input:
 * Test case 6.4
 * Go into the same note as you recently created
@@ -91,7 +86,7 @@ Make sure to remember what day you are adding a note to
 
 ***
 
-# Test case 7.2, successful change of a note
+# Test case 7.2, successful change of an event
 ### Input:
 * Test case 7.1
 * Change Title to "Changed title"
@@ -106,7 +101,7 @@ Make sure to remember what day you are adding a note to
 
 ***
 
-# Test case 7.3, Updating note with too short title
+# Test case 7.3, Updating event with too short title
 ### Input:
 * Test case 7.1
 * Write "" (nothing) in Title
@@ -116,11 +111,11 @@ Make sure to remember what day you are adding a note to
 * Message: "Title is too short, should be at least 1 characters long"
 * Shows the form with Note filled in, like "This is my changed note"
 
-![](https://i.gyazo.com/605a7786a7ec33c5280a4d81b9ba620a.png)
+![](https://i.gyazo.com/0175c2e07d84743469b1642763e0c48a.png)
 
 ***
 
-# Test case 7.4, Updating note with too short note
+# Test case 7.4, Updating event with too short note
 ### Input:
 * Test case 7.1
 * Write "Changed title" in Title
@@ -130,6 +125,6 @@ Make sure to remember what day you are adding a note to
 * Message: "Note is too short, should be at least 1 characters long"
 * Shows the form with Title filled in, like "Changed title"
 
-![](https://i.gyazo.com/605a7786a7ec33c5280a4d81b9ba620a.png)
+![](https://i.gyazo.com/5953cf3c843b009f0981f95fbda9b436.png)
 
 ***
