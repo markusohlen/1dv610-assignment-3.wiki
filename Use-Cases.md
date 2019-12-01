@@ -71,7 +71,7 @@ A user is authenticated. Ex. UC1, UC3
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System selects current month as default
 ***
 
-# UC6 Add note to day
+# UC6 Add event to day
 ### Preconditions
 A user is authenticated. Ex. UC1, UC3 and has correct month UC5
 ### Main scenario
@@ -89,15 +89,15 @@ A user is authenticated. Ex. UC1, UC3 and has correct month UC5
 
 ***
 
-# UC7 Change a note
+# UC7 Change an event
 ### Preconditions
-A user is authenticated. Ex. UC1, UC3 and has added a note UC6
+A user is authenticated. Ex. UC1, UC3 and has added an event UC6
 ### Main scenario
-1. User presses a day where a note has been added
+1. User presses a day where an event has been added
 2. System shows a form with title, message and an update button
 3. User changes the form
 4. User presses update
-5. System updates the note
+5. System updates the event
 ### Alternative Scenarios
 ● 5a. System cannot update (bad input for title or message)
 
