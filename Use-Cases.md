@@ -104,3 +104,20 @@ A user is authenticated. Ex. UC1, UC3 and has added an event UC6
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System shows error message
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Step 2 in Main scenario
+
+***
+
+# UC8 Delete an event
+### Preconditions
+A user is authenticated. Ex- UC1, UC3 and has a correct month UC5
+### Main scenario
+1. User presses desired day
+2. System shows a form with title, message, delete and a save button
+3. User presses delete
+4. System prompts for confirmation
+5. User accepts confirmation
+6. System deletes the event
+### Alternative Scenarios
+* 5a. User declines confirmation
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i. System doesn't delete the event
